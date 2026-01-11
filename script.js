@@ -9,7 +9,7 @@ async function getAdvice() {
   try {
     const response = await fetch('https://api.apiverve.com/v1/advice', {
       headers: {
-        'X-API-Key': 'fad7f57a-abea-4177-b33f-f9c41481f3cf'
+        'X-API-Key': 'API_Key'
       }
     });
 
